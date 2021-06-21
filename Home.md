@@ -4,14 +4,19 @@ Welcome to the BioImageArchiveDemo wiki!
 
 This BioImageArchiveDemo is a REST application to store and retrieve metadata of images, developed using Java 1.8 and Spring Boot Framework. We'll store the image metadata object in an H2 in-memory database, and access them via Java Persistence API (JPA).
 
+Note:
+* To Access the in-memory H2 database use this [link](http://localhost:8080/h2-console). Credentials are stored in the [application.properties](https://github.com/avinash28196/BioImageArchiveDemo/blob/main/BioImageArchiveAPI/src/main/resources/application.properties) file. 
+* To Access the main [method](https://github.com/avinash28196/BioImageArchiveDemo/blob/main/BioImageArchiveAPI/src/main/java/com/bioimage/archive/demo/BioImageArchiveApplication.java). 
+* To Access [test ](https://github.com/avinash28196/BioImageArchiveDemo/blob/main/BioImageArchiveAPI/src/test/java/com/bioimage/archive/demo/BioImageArchiveApplicationTests.java)cases
+
+
 # Installation
 
 1. JDK 1.8 or later
 2. Maven 3.2+
-3. IntelliJ IDEA
-4. Docker (Optional)
-5. Git CLI (Optional)
-
+3. IntelliJ IDEA 
+4. Docker 
+5. Git CLI 
 
 
 # Running the application.
