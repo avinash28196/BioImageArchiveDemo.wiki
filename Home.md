@@ -25,8 +25,9 @@ git clone avinash28196/BioImageArchiveDemo
 
 1. Open a terminal and navigate to the project folder ` cd BioImageArchiveAPI/`
 2. By doing ls you should be able to see the Dockerfile
-3. Make sure Docker is running in your OS.
-4. Using the terminal and given command build a docker image `docker build -t springio/bio-image-archive .`
+3. Or you can pull the docker image form docker hub using this command `docker pull nextbitgeek/bio-image-archive:latest` 
+4. Make sure Docker is running in your OS.
+5. Using the terminal and given command build a docker image `docker build -t nextbitgeek/bio-image-archive .`
 ```\Sending build context to Docker daemon  40.31MB
 Step 1/4 : FROM openjdk:8-jdk-alpine
  ---> a3562aa0b991
@@ -67,5 +68,20 @@ Successfully tagged springio/bio-image-archive:latest
 5. Once the build is successful run the application using the following command `mvn spring-boot:run`.
 
 
+# Testing the endpoints using a browser or Postman tool.
+
+1. http://localhost:8080/images returns a list of accession IDs as JSON. 
+![](https://github.com/avinash28196/BioImageArchiveDemo/blob/main/Images/Ids.PNG) 
+
+***
+
+2. http://localhost:8080/accessions/BIA-01/metadata returns all attributes associated with a particular accession as JSON.
+![](https://github.com/avinash28196/BioImageArchiveDemo/blob/main/Images/Metadata.PNG)
+
+***
+
+3. http://localhost:8080/accessions/BIA-02/imagesize returns the total size in bytes of an accession. 
+ This is the product of its dimensions and the voxel_size_bytes attribute.
+![](https://github.com/avinash28196/BioImageArchiveDemo/blob/main/Images/ImageSize.PNG)
 
 
